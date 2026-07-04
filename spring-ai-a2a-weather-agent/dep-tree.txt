@@ -1,0 +1,5 @@
+com.example:spring-ai-a2a-weather-agent:jar:0.0.1-SNAPSHOT
+\- org.springaicommunity:spring-ai-a2a-server-autoconfigure:jar:0.3.0:compile
+   \- org.springaicommunity:spring-ai-a2a-server:jar:0.3.0:compile
+      \- org.springframework:spring-webmvc:jar:7.0.8:compile
+         \- org.springframework:spring-web:jar:7.0.8:compile
